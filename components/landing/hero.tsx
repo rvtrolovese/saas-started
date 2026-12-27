@@ -23,7 +23,7 @@ export function Hero() {
     <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
       <div className="flex flex-col items-start gap-6">
         <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl">
-          Plan the work. See it ship.
+          Create your own AI videos for social media
         </h1>
         <p className="max-w-md text-lg text-pretty text-muted-foreground">
           Acme gives your team one shared list of what&apos;s happening, who has
